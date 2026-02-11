@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_bg">#FF0D0D0D</color>
+    <color name="accent_amber">#FFFFB300</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FF808080</color>
+    <color name="surface_overlay">#990D0D0D</color>
+</resources>

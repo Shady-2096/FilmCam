@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FilmCam</string>
+    <string name="lens_ultrawide">0.6x</string>
+    <string name="lens_wide">1x</string>
+    <string name="lens_tele">3x</string>
+    <string name="shutter">Shutter</string>
+    <string name="settings">Settings</string>
+    <string name="grid">Grid</string>
+    <string name="permission_camera_rationale">FilmCam needs camera access to take photos.</string>
+</resources>
